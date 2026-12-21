@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-21",
+  "collected_at": "2026-12-21T14:00:12.757813+00:00",
+  "total_events": 55,
+  "by_source": {
+    "USGS": 7,
+    "BMKG": 1,
+    "ReliefWeb": 11,
+    "WHO": 24,
+    "GDACS": 12
+  },
+  "by_type": {
+    "earthquake": 19,
+    "disease": 20,
+    "other": 9,
+    "flood": 7
+  },
+  "events": [
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 5.3 - 32 km ESE of Erciş, Turkey",
+      "summary": "M 5.3 - 32 km ESE of Erciş, Turkey. Time  2026-12-21 12:40:37 UTC  2026-12-21 12:40:37 UTC at epicenter  Location  38.866&deg;N 43.677&deg;E  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 5.0 - 8 km NE of La Cocha, Argentina",
+      "summary": "M 5.0 - 8 km NE of La Cocha, Argentina. DYFI? -  II     Time  2026-12-21 07:23:11 UTC  2026-12-21 07:23:11 UTC at epicenter  Location  27.714&deg;S 65.533&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea",
+      "summary": "M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea. Time  2026-12-21 04:11:00 UTC  2026-12-21 04:11:00 UTC at epicenter  Location  7.293&deg;S 147.612&deg;E  Depth  46.89 km (29.13 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
+      "summary": "M 4.9 - 132 km NW of Neiafu, Tonga. Time  2026-12-21 01:48:45 UTC  2026-12-21 01:48:45 UTC at epicenter  Location  17.842&deg;S 174.912&deg;W  Depth  205.11 km (127.45 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.8 - 150 km NW of Puerto Villamil, Ecuador",
+      "summary": "M 4.8 - 150 km NW of Puerto Villamil, Ecuador. Time  2026-12-21 00:06:19 UTC  2026-12-21 00:06:19 UTC at epicenter  Location  0.074&deg;S 92.001&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.5 - 101 km W of El Aguilar, Argentina",
+      "summary": "M 4.5 - 101 km W of El Aguilar, Argentina. Time  2026-12-20 14:41:03 UTC  2026-12-20 14:41:03 UTC at epicenter  Location  23.265&deg;S 66.670&deg;W  Depth  203.27 km (126.30 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran",
+      "summary": "M 4.6 - 117 km SSE of Kūh Sefīd, Iran. Time  2026-12-20 14:37:03 UTC  2026-12-20 14:37:03 UTC at epicenter  Location  28.286&deg;N 57.233&deg;E  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl",
+      "published": "2026-12-21",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "BMKG",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "Gempa M3.8 — Pusat gempa berada di laut 30 km timur Morowali",
+      "summary": "Magnitude 3.8, Depth 5 km, Location: Pusat gempa berada di laut 30 km timur Morowali. Potential: Gempa ini dirasakan untuk diteruskan pada masyarakat",
+      "url": "https://www.bmkg.go.id",
+      "published": "20 Des 2026",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00",
+      "latitude": null,
+      "longitude": null,
+      "magnitude": 3.8
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+      "summary": "World: ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict. Country: World \n                                       Source: International Committee of the Red Cross \n                                                                                               The International Committee of the Red Cross (ICRC) and Africa Centres for Disease Control and Prevention (Africa CDC) held a joint event in Addis Ababa, Ethiopia, on 24 November on the sidelines of the fifth International Conference on Public Health in Africa (  CPHIA 2026  ) to discuss the prote",
+      "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+      "published": "Mon, 21 Dec 2026 13:54:00 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026)",
+      "summary": "The humanitarian response to the June 2026 earthquakes in Venezuela - Lessons for the current phase, the transition and the design of 2027 projects (November 2026). Country: Venezuela (Bolivarian Republic of) \n                                       Source: Instituto de Estudios sobre Conflictos y Acción Humanitaria \n                                                                                 \n                         Please refer to the attached file. \n                         This report presents the results of a real-time learning exercise on the humanitarian response to the earthquakes ",
+      "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/humanitarian-response-june-2026-earthquakes-venezuela-lessons-current-phase-transition-and-design-2027-projects-november-2026",
+      "published": "Mon, 21 Dec 2026 13:47:46 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "More Food, More Jobs, More Hope: World Bank Expands Support for Sudanese Families",
+      "summary": "More Food, More Jobs, More Hope: World Bank Expands Support for Sudanese Families. Country: Sudan \n                                       Source: World Bank \n                                                                                                 US$240 million in new and additional financing will help families meet urgent needs, support young people to earn a living, and help farmers restore food production.   \n  WASHINGTON, December 21, 2026  – For millions of families in Sudan, the ongoing conflict has made everyday life a struggle. Putting food on the table, caring for a young chil",
+      "url": "https://reliefweb.int/report/sudan/more-food-more-jobs-more-hope-world-bank-expands-support-sudanese-families",
+      "published": "Mon, 21 Dec 2026 13:43:34 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard",
+      "summary": "oPt: Gaza: Where winter flooding turns wastewater into a serious public health hazard. Country: occupied Palestinian territory \n                                       Source: International Committee of the Red Cross \n                                                                                               Palestinians in Gaza live surrounded by wastewater. It makes people ill. Heavy rains and winter flooding only make it worse. For communities to live in health and with dignity, they need more than temporary fixes – they need sustainable solutions. \n Dr Nesma Kuhail is speaking from Gaza ",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/gaza-where-winter-flooding-turns-wastewater-serious-public-health-hazard",
+      "published": "Mon, 21 Dec 2026 13:40:13 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict",
+      "summary": "World: South Asia Dialogue on Peacetime Preparedness for Protection of Civilians in Conflict. Country: World \n                                       Source: International Committee of the Red Cross \n                                                                                               Why preparedness in peacetime matters \n More than 130 conflicts around the world continue to place civilians in precarious environments. Civilians are killed and injured, families are separated and livelihoods are destroyed. International Humanitarian Law (IHL) can help protect civilians. But protecting c",
+      "url": "https://reliefweb.int/report/world/south-asia-dialogue-peacetime-preparedness-protection-civilians-conflict",
+      "published": "Mon, 21 Dec 2026 13:31:08 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations",
+      "summary": "DR Congo: Beni: why is trust proving so hard to rebuild? - Community perceptions, rumours and expectations. Country: Democratic Republic of the Congo \n                                       Source: Mercy Corps \n                                                                                                   \n                         Please refer to the attached file. \n                          Introduction  \n The Democratic Republic of the Congo (DRC) is facing its 17th Ebola epidemic, declared in May 2026. It is the largest ever recorded in the country. As of 1 December, 12,484 confirmed cas",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
+      "published": "Mon, 21 Dec 2026 13:20:05 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "World: Three ways the strongest El Niño on record will threaten children in 2027",
+      "summary": "World: Three ways the strongest El Niño on record will threaten children in 2027. Countries: World, Cook Islands, Fiji, Haiti, Kenya, Madagascar, Malawi, Peru, Samoa, Tonga, Uganda, Zambia \n                                       Source: Save the Children \n                                                                                                LONDON/GENEVA 21 December 2026 –  The strongest El Niño on record will continue to fuel extreme weather around the world in 2027, pushing more children into hunger, exposing them to deadly diseases, and disrupting their education, Save the Children",
+      "url": "https://reliefweb.int/report/world/three-ways-strongest-el-nino-record-will-threaten-children-2027",
+      "published": "Mon, 21 Dec 2026 13:03:04 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026",
+      "summary": "Indonesia: ASEAN Weekly Disaster Update Week 51 | 14 - 20 December 2026. Countries: Indonesia, Malaysia, Philippines \n                                       Source: ASEAN Coordinating Centre for Humanitarian Assistance \n                                                                                 \n                         Please refer to the attached Infographic. \n                          REGIONAL SUMMARY:  \n During the fifty-first week of 2026, a total of 77 disasters were reported across ASEAN region, including earthquakes, floods, landslides, and wind-related disasters. In Indonesia,  B",
+      "url": "https://reliefweb.int/report/indonesia/asean-weekly-disaster-update-week-51-14-20-december-2026",
+      "published": "Mon, 21 Dec 2026 12:37:15 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "Ukraine Health Cluster Partner Emergency Response to Attacks, as of 30 November 2026",
+      "summary": "Ukraine Health Cluster Partner Emergency Response to Attacks, as of 30 November 2026. Country: Ukraine \n                                       Sources: Health Cluster, World Health Organization \n                                                                                 \n                         Please refer to the attached Infographic.",
+      "url": "https://reliefweb.int/report/ukraine/ukraine-health-cluster-partner-emergency-response-attacks-30-november-2026",
+      "published": "Mon, 21 Dec 2026 12:16:33 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026)",
+      "summary": "Nepal: Rasuwa Flood Situation Report No. 14 (As of 16 December 2026). Country: Nepal \n                                       Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident Coordinator in Nepal \n                                                                                                   \n                         Please refer to the attached file. \n                          HIGHLIGHTS  \n  The Government of Nepal has published the Post Disaster Needs Assessment (PDNA) for the Rasuwa–Bhotekoshi flood of 26 August 2026, estimating total damage and losses at NPR 4",
+      "url": "https://reliefweb.int/report/nepal/nepal-rasuwa-flood-situation-report-no-14-16-december-2026",
+      "published": "Mon, 21 Dec 2026 11:45:30 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "Resilient systems: What sustainability looks like in Afghanistan",
+      "summary": "Resilient systems: What sustainability looks like in Afghanistan. Country: Afghanistan \n                                       Source: Concern Worldwide \n                                                                                               As I arrived at the Family Health House in Ghanj, a large group of women and young children were waiting outside to see one of the two midwives who run the clinic. Inside, solar power keeps vaccines cold, running water ensures a clean environment and safe deliveries and bright, well-equipped consultation rooms offered something that can be difficult",
+      "url": "https://reliefweb.int/report/afghanistan/resilient-systems-what-sustainability-looks-afghanistan",
+      "published": "Mon, 21 Dec 2026 11:03:06 +0000",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "summary": "New WHO technical package to help countries improve health data for COVID-19 response and beyond. Today, as part of its commitment to strengthening health information systems and improving health[1], especially in the context of the COVID-19 pandemic, WHO announced a new approach to improving access to life-saving data: the  SCORE for Health Data Technical Package.  The COVID-19 pandemic has highlighted the urgent need for timely and reliable data to drive strategic health action. Too many countries still lack both the infrastructure to routinely gather health data and the analytical capacity ",
+      "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+      "published": "Sat, 10 Oct 2026 07:49:45 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "other",
+      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+      "summary": "COVID-19 disrupting mental health services in most countries, WHO survey. The COVID-19 pandemic has disrupted or halted critical mental health services in 93% of countries worldwide while the demand for mental health is increasing, according to a new WHO survey. The survey of 130 countries provides the first global data showing\n    the devastating impact of COVID-19 on access to mental health services and underscores the urgent need for increased funding.   The survey was published ahead of WHO&rsquo;s  Big Event for Mental Health  &nbsp;̶&nbsp; a global online advocacy event on 10 October tha",
+      "url": "https://www.who.int/news/item/05-10-2020-covid-19-disrupting-mental-health-services-in-most-countries-who-survey",
+      "published": "Tue, 06 Oct 2020 16:42:38 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
+      "summary": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries. A full access package includes WHO policy guidance on the use of antigen-based rapid diagnostic tests, manufacturer volume guarantees for low and middle-income countries,&nbsp; catalytic funding to assist governments to deploy the tests and an initial US$50 million procurement fund    Several rapid, point-of-care antigen tests are being assessed by WHO for Emergency Use Listing (EUL)    Agreements between the Bill &amp; Melinda Gates Foundation and test manufacturers ",
+      "url": "https://www.who.int/news/item/28-09-2020-global-partnership-to-make-available-120-million-affordable-quality-covid-19-rapid-tests-for-low--and-middle-income-countries",
+      "published": "Mon, 28 Sep 2020 18:37:30 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+      "summary": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic. WHO to roll out learning and monitoring tools to improve service provision during pandemic   The World Health Organization (WHO) today published a first indicative  survey on the impact of COVID-19 on health systems  based on 105 countries&rsquo; reports. Data collected from five regions over the period from March\n    to June 2020 illustrate that almost every country (90%) experienced disruption to its health services, with low- and middle-income countries reporting the greates",
+      "url": "https://www.who.int/news/item/31-08-2020-in-who-global-pulse-survey-90-of-countries-report-disruptions-to-essential-health-services-since-covid-19-pandemic",
+      "published": "Mon, 31 Aug 2020 10:00:25 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+      "summary": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility. Nine CEPI-supported candidate vaccines are part of the COVAX initiative, with a further nine candidates under evaluation, and procurement conversations on-going with additional producers not currently receiving research and development (R&amp;D) funding through COVAX &ndash; giving COVAX the largest and most diverse COVID-19 vaccine portfolio in the world     80 potentially self-financing countries have submitted non-binding expressions of interest to the Gavi-coordinated COVAX Facility, joining 9",
+      "url": "https://www.who.int/news/item/24-08-2020-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccine-global-access-facility",
+      "published": "Mon, 24 Aug 2020 16:44:16 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Global polio eradication initiative applauds WHO African region for wild polio-free certification",
+      "summary": "Global polio eradication initiative applauds WHO African region for wild polio-free certification. Today, the Africa Regional Certification Commission certified the WHO African Region as wild polio-free after four years without a case. With this historic milestone, five of the six WHO regions &ndash; representing over 90% of the world&rsquo;s population\n    &ndash; are now free of the wild poliovirus, moving the world closer to achieving global polio eradication.   Only two countries worldwide continue to see wild poliovirus transmission: Pakistan and Afghanistan.   The Global Polio Eradicatio",
+      "url": "https://www.who.int/news/item/25-08-2020-global-polio-eradication-initiative-applauds-who-african-region-for-wild-polio-free-certification",
+      "published": "Mon, 24 Aug 2020 12:56:01 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+      "summary": "World Humanitarian Day 2020: A tribute to aid workers on the front lines. Amid a global pandemic, unprecedented needs and growing insecurity, aid workers and health-care responders are staying and delivering to the world&rsquo;s most vulnerable people.      Last year was the most violent on record for humanitarians, with 483 attacked, 125 killed, 234 wounded and 124 kidnapped. The UN condemns all attacks on humanitarians.      OCHA and partners present the inspiring stories of humanitarian #RealLifeHeroes who are stepping up to meet the challenges.   Today, World Humanitarian Day, the world ho",
+      "url": "https://www.who.int/news/item/19-08-2020-world-humanitarian-day-2020-a-tribute-to-aid-workers-on-the-front-lines",
+      "published": "Wed, 19 Aug 2020 07:55:05 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Plane carrying WHO trauma and surgical supplies arrives in Beirut, Lebanon",
+      "summary": "Plane carrying WHO trauma and surgical supplies arrives in Beirut, Lebanon. A plane carrying 20 tonnes of WHO health supplies has landed in Beirut, Lebanon, to support the treatment of patients injured by the massive blast that occurred in the city on 4 August. The supplies will cover 1000 trauma interventions and 1000 surgical interventions for people suffering from injuries and burns resulting from the blast.  The shipment was airlifted from WHO&rsquo;s logistics hub in Dubai earlier this afternoon using a plane donated by the Government of the United Arab Emirates, a key WHO partner in heal",
+      "url": "https://www.who.int/news/item/05-08-2020-plane-carrying-who-trauma-and-surgical-supplies-arrives-in-beirut-lebanon",
+      "published": "Fri, 07 Aug 2020 14:38:20 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+      "summary": "COVID-19 Emergency Committee highlights need for response efforts over long term. The Emergency Committee on COVID-19, convened by the WHO Director-General under the International Health Regulations (2005) (IHR), held its fourth meeting on 31 July. In its statement following the meeting, published today, it expressed &ldquo;appreciation for WHO and partners&rsquo; COVID-19 pandemic response efforts, and highlighted the anticipated lengthy duration of this COVID-19 pandemic, noting the importance of sustained community, national, regional, and global response efforts.&rdquo;&nbsp;&nbsp;   After",
+      "url": "https://www.who.int/news/item/01-08-2020-covid-19-emergency-committee-highlights-need-for-response-efforts-over-long-term",
+      "published": "Sat, 01 Aug 2020 14:47:25 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+      "summary": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response. Launching today, the COVID-19 Law Lab initiative gathers and shares legal documents from over 190 countries across the world to help states establish and implement strong legal frameworks to manage the pandemic. The goal is to ensure that laws protect the health and wellbeing of individuals and communities and that they adhere to international human rights standards.   The new Lab (at  www.COVIDLawLab.org ) is a joint project of United Nations Development Programme (UNDP), the World Health Org",
+      "url": "https://www.who.int/news/item/22-07-2020-new-covid-19-law-lab-to-provide-vital-legal-information-and-support-for-the-global-covid-19-response",
+      "published": "Wed, 22 Jul 2020 14:01:26 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "WHO Director-General pays tribute to Spain’s sacrifices and leadership to confront COVID-19",
+      "summary": "WHO Director-General pays tribute to Spain’s sacrifices and leadership to confront COVID-19. &nbsp;  World Health Organization Director-General Dr Tedros Adhanom Ghebreyesus today joined the leadership of Spain, paying homage to those who have lost their lives in the country due to COVID-19, saluting the heroic efforts of heath workers and praising the\n    government&rsquo;s resolute and robust response to reverse the virus&rsquo;s transmission.   &ldquo;It is with great respect that I join the King of Spain, the Prime Minister and the entire government of the country to pay tribute to the peo",
+      "url": "https://www.who.int/news/item/16-07-2020-who-director-general-pays-tribute-to-spain-s-sacrifices-and-leadership-to-confront-covid-19",
+      "published": "Thu, 16 Jul 2020 11:36:26 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+      "summary": "More than 150 countries engaged in COVID-19 vaccine global access facility. Seventy-five countries submit expressions of interest to COVAX Facility, joining up to 90 further countries which could be supported by the COVAX Advance Market Commitment (AMC)    The COVAX Facility, and the AMC within it, is designed to guarantee rapid, fair and equitable access to COVID-19 vaccines for every country in the world, rich and poor, to make rapid progress towards slowing the pandemic&nbsp;      Interest from governments representing more than 60% of the world&rsquo;s population offers &lsquo;tremendous v",
+      "url": "https://www.who.int/news/item/15-07-2020-more-than-150-countries-engaged-in-covid-19-vaccine-global-access-facility",
+      "published": "Wed, 15 Jul 2020 14:39:21 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "other",
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "summary": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns. Rome &ndash; More people are going hungry, an annual study by the United Nations has found. Tens of millions have joined the ranks of the chronically undernourished over the past five years, and countries around the world continue to struggle with multiple forms of malnutrition.      The latest edition of the State of Food Security and Nutrition in the World, published today, estimates that almost 690 million people went hungry in 2019 &ndash; up by 10 million from 2018, and by nearly 60 milli",
+      "url": "https://www.who.int/news/item/13-07-2020-as-more-go-hungry-and-malnutrition-persists-achieving-zero-hunger-by-2030-in-doubt-un-report-warns",
+      "published": "Mon, 13 Jul 2020 14:00:59 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "earthquake",
+      "title": "Independent evaluation of global COVID-19 response announced",
+      "summary": "Independent evaluation of global COVID-19 response announced. PWHO Director-General today announced the initiation of the Independent Panel for Pandemic Preparedness and Response (IPPPR) to evaluate the world&rsquo;s response to the COVID-19 pandemic.  In  remarks  to WHO Member States, Director-General Tedros Adhanom Ghebreyesus said the Panel will be co-chaired by former Prime Minister of New Zealand Helen Clark and former President of Liberia Ellen Johnson Sirleaf. Prime Minister Clark\n    went to on lead the United Nations Development Programme and President Sirleaf is a recipient of the N",
+      "url": "https://www.who.int/news/item/09-07-2020-independent-evaluation-of-global-covid-19-response-announced",
+      "published": "Thu, 09 Jul 2020 13:40:54 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "other",
+      "title": "UN Public Service Day",
+      "summary": "UN Public Service Day. Honouring the public servants who have been working on the frontlines of the COVID-19 pandemic.       Whether working in healthcare or delivering essential services in the areas of sanitation, social welfare, education, postal delivery, transport, law enforcement, and more, public servants globally have continued to work in the community as many people shelter at home, risking their lives to ensure ours can continue.      WHO Director-General joined a virtual high-level panel at the United Nations to mark Public Service Day on 23 June to honour the women and men who are ",
+      "url": "https://www.who.int/news/item/23-06-2020-un-public-service-day",
+      "published": "Wed, 08 Jul 2020 04:19:37 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "WHO experts to travel to China",
+      "summary": "WHO experts to travel to China. WHO experts will travel to China to work together with their Chinese counterparts to prepare scientific plans for identifying the zoonotic source of the SARS-COV-2 virus. The experts will develop the scope and TOR for a WHO-led international mission. &nbsp;     Identifying the origin of emerging viral disease has proven complex in past epidemics in different countries. A well planned series of scientific researches will advance the understanding of animal reservoirs and the route of transmission to humans. The process is an evolving endeavor which may lead to fu",
+      "url": "https://www.who.int/news/item/07-07-2020-who-experts-to-travel-to-china",
+      "published": "Tue, 07 Jul 2020 18:56:21 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+      "summary": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls. Seventy-three countries have warned that they are at risk of stock-outs of antiretroviral (ARV) medicines as a result of the COVID-19 pandemic, according to a new WHO survey conducted ahead of the International AIDS Society&rsquo;s biannual conference. Twenty-four countries reported having either a critically low stock of ARVs or disruptions in the supply of these life-saving medicines.&nbsp;\n  The survey follows a  modelling exercise \n convened by WHO and UNAIDS in May which forecasted that a six-month disrupt",
+      "url": "https://www.who.int/news/item/06-07-2020-who-access-to-hiv-medicines-severely-impacted-by-covid-19-as-aids-response-stalls",
+      "published": "Mon, 06 Jul 2020 14:00:26 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Listings of WHO’s response to COVID-19",
+      "summary": "Listings of WHO’s response to COVID-19. WHO provides this timeline of the organization’s COVID-19 response activities for general information. WHO will update the timeline on a regular basis and in light of evolving events and new information. Unless noted otherwise, country-specific information and data are as reported to WHO by its Member States. \nThis timeline continues in the spirit of, and supersedes, the WHO Rolling Updates and the WHO Timeline statement published in April 2020. It is not intended to be exhaustive and does not contain details of every event or WHO activity. \nAs of 29 Jun",
+      "url": "https://www.who.int/news/item/29-06-2020-covidtimeline",
+      "published": "Mon, 29 Jun 2020 14:24:38 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "other",
+      "title": "The World Health Organization reminds public to remain vigilant through Mr Bean’s Essential COVID-19 Checklist",
+      "summary": "The World Health Organization reminds public to remain vigilant through Mr Bean’s Essential COVID-19 Checklist. Public Service Announcement reminds people about the importance of\nwashing hands, physical distancing and showing kindness            The World Health Organization (WHO), Project Everyone and Tiger Aspect\nProductions have partnered to launch a Public Service Announcement (PSA) using global\ncomedy cartoon star, Mr Bean.    &nbsp;             With cases of COVID-19\ncontinuing to rise globally, &ldquo;Mr Bean&rsquo;s Essential COVID-19 Checklist&rdquo; is a reminder\nto people about the ",
+      "url": "https://www.who.int/news/item/22-06-2020-the-world-health-organization-reminds-public-to-remain-vigilant-through-mr-bean-s-essential-covid-19-checklist",
+      "published": "Mon, 22 Jun 2020 09:51:24 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Statement from Dr Mike Ryan, Executive Director, WHO Health Emergencies Programme at the Yemen High-level Pledging Conference",
+      "summary": "Statement from Dr Mike Ryan, Executive Director, WHO Health Emergencies Programme at the Yemen High-level Pledging Conference. (Thank you Mark, Shukran Dr. Al Rabeeah)   I am speaking today on behalf of WHO Director-General Dr Tedros, and of Dr Ahmed Al-Mandhari, WHO Regional Director for the Eastern Mediterranean Region&nbsp;  Excellencies, distinguished delegates, ladies and gentlemen, salam aleikum,&nbsp;  As we all know, Yemen is the most complex humanitarian operation in the world. &nbsp;   Indeed, when Dr Al-Mandhari&nbsp; - who is also participating in this event - visited Yemen last ye",
+      "url": "https://www.who.int/news/item/02-06-2020-statement-from-dr-mike-ryan-executive-director-who-health-emergencies-programme-at-the-yemen-high-level-pledging-conference",
+      "published": "Wed, 03 Jun 2020 09:32:42 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "Stop tobacco industry exploitation of children and young people",
+      "summary": "Stop tobacco industry exploitation of children and young people. The World Health Organization is today launching a new kit for school students aged 13-17 to alert them to the tobacco industry tactics used to hook them to addictive products. Every year the tobacco industry invests more than USD 9 billion to advertise its products. Increasingly, it is targeting young people with nicotine and tobacco products in a bid to replace the 8 million people that its products kill every year.  \n This year&rsquo;s WHO&rsquo;s World No Tobacco Day campaign focuses on protecting children and young people fr",
+      "url": "https://www.who.int/news/item/29-05-2020-stop-tobacco-industry-exploitation-of-children-and-young-people",
+      "published": "Fri, 29 May 2020 04:00:52 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "At least 80 million children under one at risk of diseases such as diphtheria, measles and polio as COVID-19 disrupts routine vaccination efforts, warn Gavi, WHO and UNICEF",
+      "summary": "At least 80 million children under one at risk of diseases such as diphtheria, measles and polio as COVID-19 disrupts routine vaccination efforts, warn Gavi, WHO and UNICEF. COVID 19 is disrupting life-saving immunization services around the world, putting millions of children &ndash; in rich and poor countries alike &ndash; at risk of diseases like diphtheria, measles and polio. This stark warning comes from the World Health\n    Organization, UNICEF and Gavi, the Vaccine Alliance ahead of the Global Vaccine Summit on 4 June, at which world leaders will come together to help maintain immunizat",
+      "url": "https://www.who.int/news/item/22-05-2020-at-least-80-million-children-under-one-at-risk-of-diseases-such-as-diphtheria-measles-and-polio-as-covid-19-disrupts-routine-vaccination-efforts-warn-gavi-who-and-unicef",
+      "published": "Fri, 22 May 2020 14:59:57 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "other",
+      "title": "WHO and UNHCR join forces to improve health services for refugees, displaced and stateless people",
+      "summary": "WHO and UNHCR join forces to improve health services for refugees, displaced and stateless people. The World Health Organization (WHO) and UNHCR, the UN Refugee Agency today signed a new agreement to strengthen and advance public health services for the millions of forcibly displaced people around the world.  The agreement updates and expands an existing 1997 agreement between the two organizations. A key aim this year will be to support ongoing efforts to protect some 70 million forcibly displaced people from COVID-19. Around 26 million of these are refugees, 80 per cent of whom are sheltered",
+      "url": "https://www.who.int/news/item/21-05-2020-who-and-unhcr-join-forces-to-improve-health-services-for-refugees-displaced-and-stateless-people",
+      "published": "Thu, 21 May 2020 10:06:48 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "WHO",
+      "trust_score": 0.9,
+      "crisis_type": "disease",
+      "title": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all",
+      "summary": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all. Geneva, 15 May 2020 &ndash; Presidents Carlos Alvarado Quesada of Costa Rica and Sebasti&aacute;n Pi&ntilde;era of Chile joined WHO Director-General Dr Tedros Adhanom Ghebreyesus today to announce progress on a technology platform that aims to lift access barriers to effective vaccines, medicines and other health products against COVID-19. Costa Rica proposed the idea at the beginning of the COVID-19 outbreak and several countries are now backing the proposal. \n &ldquo;Our proposal re",
+      "url": "https://www.who.int/news/item/15-05-2020-who-and-costa-rica-preview-technology-pooling-initiative-to-ensure-access-to-covid-19-health-products-for-all",
+      "published": "Fri, 15 May 2020 17:56:30 Z",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "summary": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].. On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+      "published": "Sun, 20 Dec 2026 01:17:39 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "summary": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).. On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "published": "Sat, 19 Dec 2026 21:57:25 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "summary": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.. On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
+      "published": "Sat, 19 Dec 2026 06:19:00 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+      "summary": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.. On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
+      "published": "Sat, 19 Dec 2026 05:16:58 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].",
+      "summary": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026 22:28 UTC, [unknown].. On 12/18/2026 10:28:12 PM, an earthquake occurred in Mariana Islands potentially affecting [unknown]. The earthquake had Magnitude 5.6M, Depth:112.588km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272",
+      "published": "Fri, 18 Dec 2026 22:44:32 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].",
+      "summary": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/12/2026 19:42 UTC, [unknown].. On 12/18/2026 7:42:55 PM, an earthquake occurred in Central Mid-Atlantic Ridge potentially affecting [unknown]. The earthquake had Magnitude 5.5M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247",
+      "published": "Fri, 18 Dec 2026 20:04:55 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.",
+      "summary": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 50 thousand in MMI VI.. On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 50 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198",
+      "published": "Fri, 18 Dec 2026 13:07:07 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.",
+      "summary": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06 UTC, 510 thousand in MMI IV.. On 12/18/2026 7:06:48 AM, an earthquake occurred in Indonesia potentially affecting 510 thousand in MMI IV. The earthquake had Magnitude 5.9M, Depth:104.467km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169",
+      "published": "Fri, 18 Dec 2026 07:26:33 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Italy",
+      "summary": "Green flood alert in Italy. On 17/12/2026, a flood started in Italy, lasting until 21/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+      "published": "Mon, 21 Dec 2026 12:41:01 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Ecuador, Indonesia",
+      "summary": "Green flood alert in Ecuador, Indonesia. On 16/12/2026, a flood started in Ecuador, Indonesia, lasting until 18/12/2026 (last update). The flood caused 1 deaths and 67 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325",
+      "published": "Fri, 18 Dec 2026 11:35:45 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Peru",
+      "summary": "Green flood alert in Peru. On 16/12/2026, a flood started in Peru, lasting until 18/12/2026 (last update). The flood caused 5 deaths and 0 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326",
+      "published": "Fri, 18 Dec 2026 11:36:17 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Israel",
+      "summary": "Green flood alert in Israel. On 16/12/2026, a flood started in Israel, lasting until 18/12/2026 (last update). The flood caused 0 deaths and 0 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327",
+      "published": "Fri, 18 Dec 2026 15:23:01 GMT",
+      "collected_at": "2026-12-21T14:00:12.757813+00:00"
+    }
+  ]
+}
