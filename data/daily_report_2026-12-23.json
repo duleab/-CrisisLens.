@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-23",
+  "collected_at": "2026-12-23T12:59:03.905438+00:00",
+  "total_events": 31,
+  "by_source": {
+    "USGS": 11,
+    "BMKG": 1,
+    "ReliefWeb": 11,
+    "GDACS": 8
+  },
+  "by_type": {
+    "earthquake": 17,
+    "other": 4,
+    "disease": 5,
+    "flood": 4,
+    "storm": 1
+  },
+  "events": [
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.5 - 33 km NE of Okhotsk, Russia",
+      "summary": "M 4.5 - 33 km NE of Okhotsk, Russia. Time  2026-12-23 12:02:52 UTC  2026-12-23 12:02:52 UTC at epicenter  Location  59.542&deg;N 143.687&deg;E  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.6 - 99 km E of La Tirana, Chile",
+      "summary": "M 4.6 - 99 km E of La Tirana, Chile. DYFI? -  II     Time  2026-12-23 09:11:12 UTC  2026-12-23 09:11:12 UTC at epicenter  Location  20.303&deg;S 68.706&deg;W  Depth  122.84 km (76.33 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.9 - south of the Fiji Islands",
+      "summary": "M 4.9 - south of the Fiji Islands. Time  2026-12-23 07:10:52 UTC  2026-12-23 07:10:52 UTC at epicenter  Location  23.777&deg;S 179.906&deg;E  Depth  521.75 km (324.20 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.7 - 7 km SE of El Cacao, Panama",
+      "summary": "M 4.7 - 7 km SE of El Cacao, Panama. Time  2026-12-23 00:45:13 UTC  2026-12-23 00:45:13 UTC at epicenter  Location  7.406&deg;N 80.357&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.7 - 62 km NW of Abra Pampa, Argentina",
+      "summary": "M 4.7 - 62 km NW of Abra Pampa, Argentina. Time  2026-12-23 00:05:05 UTC  2026-12-23 00:05:05 UTC at epicenter  Location  22.366&deg;S 66.169&deg;W  Depth  266.68 km (165.71 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 5.2 - 229 km SE of Hihifo, Tonga",
+      "summary": "M 5.2 - 229 km SE of Hihifo, Tonga. Time  2026-12-22 20:21:08 UTC  2026-12-22 20:21:08 UTC at epicenter  Location  17.239&deg;S 172.108&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.7 - 152 km WSW of Santa Genoveva de Docordó, Colombia",
+      "summary": "M 4.7 - 152 km WSW of Santa Genoveva de Docordó, Colombia. Time  2026-12-22 19:55:01 UTC  2026-12-22 19:55:01 UTC at epicenter  Location  3.902&deg;N 78.695&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 5.4 - 120 km S of Akureyri, Iceland",
+      "summary": "M 5.4 - 120 km S of Akureyri, Iceland. PAGER -  GREEN    ShakeMap -  VII     Time  2026-12-22 17:43:31 UTC  2026-12-22 17:43:31 UTC at epicenter  Location  64.614&deg;N 17.791&deg;W  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.6 - Carlsberg Ridge",
+      "summary": "M 4.6 - Carlsberg Ridge. Time  2026-12-22 16:37:59 UTC  2026-12-22 16:37:59 UTC at epicenter  Location  1.349&deg;S 67.602&deg;E  Depth  10.00 km (6.21 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.8 - 2 km WNW of Agrón, Spain",
+      "summary": "M 4.8 - 2 km WNW of Agrón, Spain. DYFI? -  VII     Time  2026-12-22 16:32:35 UTC  2026-12-22 16:32:35 UTC at epicenter  Location  37.041&deg;N 3.854&deg;W  Depth  7.41 km (4.61 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "USGS",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea",
+      "summary": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea. Time  2026-12-22 15:00:29 UTC  2026-12-22 15:00:29 UTC at epicenter  Location  6.554&deg;S 149.303&deg;E  Depth  68.06 km (42.29 mi)",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9",
+      "published": "2026-12-23",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "BMKG",
+      "trust_score": 1.0,
+      "crisis_type": "earthquake",
+      "title": "Gempa M3.0 — Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur",
+      "summary": "Magnitude 3.0, Depth 9 km, Location: Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur. Potential: Gempa ini dirasakan untuk diteruskan pada masyarakat",
+      "url": "https://www.bmkg.go.id",
+      "published": "23 Des 2026",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00",
+      "latitude": null,
+      "longitude": null,
+      "magnitude": 3.0
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "Solomon Islands: Choiseul Water Security: Water, sanitation and hygiene (WASH) | Drought risk and El Niño context | 29 October-4 November 2026",
+      "summary": "Solomon Islands: Choiseul Water Security: Water, sanitation and hygiene (WASH) | Drought risk and El Niño context | 29 October-4 November 2026. Country: Solomon Islands \n                                       Source: Humanitarian Assistance And Disaster Relief Institute \n                                                                                                                  Overview:  \n This assessment examines water availability, WASH conditions and drought risk across assessed locations in Choiseul. It finds uneven recovery and limited alternatives for rainwater-dependent households",
+      "url": "https://reliefweb.int/report/solomon-islands/choiseul-water-security-water-sanitation-and-hygiene-wash-drought-risk-and-el-nino-context-29-october-4-november-2026",
+      "published": "Wed, 23 Dec 2026 12:19:32 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "World: Help shape what works at scale: An open call for solutions to persistent humanitarian problems",
+      "summary": "World: Help shape what works at scale: An open call for solutions to persistent humanitarian problems. Country: World \n                                       Sources: ELRHA, International Rescue Committee \n                                                                                               Knowing what works is not always enough. Promising solutions often fail to reach people affected by crisis – not because they don't work, but because too many barriers stand between demonstrated potential and impact at scale. \n That is the challenge at the heart of HELIX, the Humanitarian What Work",
+      "url": "https://reliefweb.int/report/world/help-shape-what-works-scale-open-call-solutions-persistent-humanitarian-problems",
+      "published": "Wed, 23 Dec 2026 11:50:04 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "Bringing disease prevention closer to people: WHO’s 2026 community engagement achievements in Afghanistan",
+      "summary": "Bringing disease prevention closer to people: WHO’s 2026 community engagement achievements in Afghanistan. Country: Afghanistan \n                                       Source: World Health Organization \n                                                                                                22 December 2026, Kabul, Afghanistan  – More than 146 000 people, nearly half of them women, received essential health information through WHO-supported community engagement activities in Afghanistan in 2026, while online awareness campaigns reached half a million people. \n In a country facing recurr",
+      "url": "https://reliefweb.int/report/afghanistan/bringing-disease-prevention-closer-people-whos-2026-community-engagement-achievements-afghanistan",
+      "published": "Wed, 23 Dec 2026 11:44:04 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026",
+      "summary": "GIEWS Country Brief: Democratic Republic of the Congo 23-December-2026. Country: Democratic Republic of the Congo \n                                       Source: Food and Agriculture Organization of the United Nations \n                                                                                                   \n                         Please refer to the attached file. \n                          FOOD SECURITY SNAPSHOT  \n • Cereal production affected by ongoing conflict and population displacements \n • Prices of maize and imported rice at high levels in 2026 \n • About 29 million people e",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+      "published": "Wed, 23 Dec 2026 11:33:50 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026",
+      "summary": "UNICEF Cambodia Situation Report No.3 (El Nino 2026-2027 Preparedness), December 2026. Country: Cambodia \n                                       Source: UN Children's Fund \n                                                                                                   \n                         Please refer to the attached file. \n                          SITUATION HIGHLIGHTS:  \n  Historical data and forecast  \n The World Meteorological Organization’s (WMO) latest seasonal outlook projects El Niño to peak in December – January, but its impact will continue well beyond. Near 100% likelihood o",
+      "url": "https://reliefweb.int/report/cambodia/unicef-cambodia-situation-report-no3-el-nino-2026-2027-preparedness-december-2026",
+      "published": "Wed, 23 Dec 2026 11:11:41 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity",
+      "summary": "World Bank Helps Bangladesh Improve Health Emergency Preparedness and Digital Connectivity. Country: Bangladesh \n                                       Source: World Bank \n                                                                                                WASHINGTON, December 22, 2026  — The World Bank Group’s Board of Executive Directors today approved two projects totaling $378 million to help Bangladesh strengthen its capacity to detect and respond to health emergencies and improve broadband connectivity and access to digital public services. Both projects will create jobs. \n  \"",
+      "url": "https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity",
+      "published": "Wed, 23 Dec 2026 11:06:58 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse",
+      "summary": "“I hadn’t lived this peacefully in a long time”: In Ukraine, Olena’s story of finding support after abuse. Country: Ukraine \n                                       Source: United Nations Population Fund \n                                                                                                UKRAINE  – For Olena*, peace now comes from ordinary things. “I watch television for as long as I want, whatever programme I want. I look at what I like on my phone,” she said. For a long time, violence within her family had made even these small pleasures difficult. \n “This life I have now – I have",
+      "url": "https://reliefweb.int/report/ukraine/i-hadnt-lived-peacefully-long-time-ukraine-olenas-story-finding-support-after-abuse",
+      "published": "Wed, 23 Dec 2026 10:09:23 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "other",
+      "title": "Myanmar Humanitarian Access Snapshot - November 2026",
+      "summary": "Myanmar Humanitarian Access Snapshot - November 2026. Country: Myanmar \n                                       Source: UN Office for the Coordination of Humanitarian Affairs \n                                                                                 \n                         Please refer to the attached Infographic.",
+      "url": "https://reliefweb.int/report/myanmar/myanmar-humanitarian-access-snapshot-november-2026",
+      "published": "Wed, 23 Dec 2026 09:54:25 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "oPt: A restored health clinic brings hope for women and newborns in Gaza",
+      "summary": "oPt: A restored health clinic brings hope for women and newborns in Gaza. Country: occupied Palestinian territory \n                                       Source: United Nations Population Fund \n                                                                                                GAZA STRIP, State of Palestine  – “I came here for medical tests to make sure my baby and I are healthy,” said Doaa while visiting Al-Hurriya healthcare centre in Gaza City. More than  1.4 million displaced people  across Gaza are still living in tents and makeshift shelters with scarce assistance, health ser",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/restored-health-clinic-brings-hope-women-and-newborns-gaza",
+      "published": "Wed, 23 Dec 2026 09:52:26 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations",
+      "summary": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations. Country: Namibia \n                                       Source: World Health Organization \n                                                                                               When a public health threat emerges, who is responsible to report? Who is the mandated authority to intervene, and how can different sectors work together to protect communities? These are among the critical questions Namibia is addressing through a comprehensive legal mapping and analysis exerci",
+      "url": "https://reliefweb.int/report/namibia/strengthening-health-security-through-law-namibia-advances-implementation-international-health-regulations",
+      "published": "Wed, 23 Dec 2026 09:48:49 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "ReliefWeb",
+      "trust_score": 0.95,
+      "crisis_type": "disease",
+      "title": "Kenya completes 42 days with no new Ebola cases",
+      "summary": "Kenya completes 42 days with no new Ebola cases. Country: Kenya \n                                       Source: World Health Organization \n                                                                                                                 **Nairobi—**Kenya today completed its 42-day countdown after the last confirmed case of Ebola caused by Bundibugyo virus was discharged from treatment. No new cases have been reported during the countdown period of heightened vigilance. \n The country confirmed its first case of the disease on 6 October 2026, triggering intense response efforts du",
+      "url": "https://reliefweb.int/report/kenya/kenya-completes-42-days-no-new-ebola-cases",
+      "published": "Wed, 23 Dec 2026 09:47:01 +0000",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "storm",
+      "title": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).",
+      "summary": "Green notification for tropical cyclone ZITA-26. Population affected by Category 1 (120 km/h) wind speeds or higher is 0  (0 in Tropical Storm).. From 22/12/2026 to 23/12/2026, a Hurricane/Typhoon > 74 mph (maximum wind speed of 139 km/h) ZITA-26 was active in SEPacific. The cyclone affects these countries: French Polynesia (vulnerability High). Estimated population affected by category 1 (120 km/h) wind speeds or higher is 0  (0 in tropical storm).",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001357",
+      "published": "Tue, 22 Dec 2026 08:20:34 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.",
+      "summary": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 20:47 UTC, Few people affected in MMI III.. On 12/21/2026 8:47:04 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI III. The earthquake had Magnitude 5.5M, Depth:118.503km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745",
+      "published": "Mon, 21 Dec 2026 20:53:31 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].",
+      "summary": "Green earthquake (Magnitude 5.8M, Depth:10km) in South Sandwich Islands Region 20/12/2026 01:00 UTC, [unknown].. On 12/20/2026 1:00:18 AM, an earthquake occurred in South Sandwich Islands Region potentially affecting [unknown]. The earthquake had Magnitude 5.8M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+      "published": "Sun, 20 Dec 2026 01:17:39 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Democratic Republic of Congo",
+      "summary": "Green flood alert in Democratic Republic of Congo. On 20/12/2026, a flood started in Democratic Republic of Congo, lasting until 22/12/2026 (last update). The flood caused 21 deaths and 0 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104329",
+      "published": "Tue, 22 Dec 2026 10:04:30 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).",
+      "summary": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).. On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "published": "Sat, 19 Dec 2026 21:57:25 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.",
+      "summary": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC, 20 thousand in MMI IV.. On 12/19/2026 6:03:01 AM, an earthquake occurred in Indonesia potentially affecting 20 thousand in MMI IV. The earthquake had Magnitude 5.7M, Depth:10km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318",
+      "published": "Sat, 19 Dec 2026 06:19:00 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "earthquake",
+      "title": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.",
+      "summary": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC, 950 thousand in MMI IV.. On 12/19/2026 4:56:46 AM, an earthquake occurred in Guatemala potentially affecting 950 thousand in MMI IV. The earthquake had Magnitude 5.5M, Depth:35km.",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313",
+      "published": "Sat, 19 Dec 2026 05:16:58 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    },
+    {
+      "source": "GDACS",
+      "trust_score": 0.95,
+      "crisis_type": "flood",
+      "title": "Green flood alert in Italy",
+      "summary": "Green flood alert in Italy. On 17/12/2026, a flood started in Italy, lasting until 22/12/2026 (last update). The flood caused 0 deaths and 3 displaced .",
+      "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328",
+      "published": "Wed, 23 Dec 2026 11:21:21 GMT",
+      "collected_at": "2026-12-23T12:59:03.905438+00:00"
+    }
+  ]
+}

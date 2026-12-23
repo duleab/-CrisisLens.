@@ -856,10 +856,10 @@ CrisisLens represents the future of disaster response — where AI transforms sc
 
 | Field | Value |
 |-------|-------|
-| **Last Run** | 2026-12-22 |
-| **Events Detected** | 50 |
-| **Sources Active** | 4 (USGS, BMKG, WHO, GDACS) |
-| **Top Crisis Type** | earthquake (21 events) |
+| **Last Run** | 2026-12-23 |
+| **Events Detected** | 31 |
+| **Sources Active** | 4 (USGS, BMKG, ReliefWeb, GDACS) |
+| **Top Crisis Type** | earthquake (17 events) |
 
-*🤖 Auto-updated daily by GitHub Actions — [View latest report](data/daily_report_2026-12-22.json)*
+*🤖 Auto-updated daily by GitHub Actions — [View latest report](data/daily_report_2026-12-23.json)*
 <!-- CRISISLENS_STATS_END -->
